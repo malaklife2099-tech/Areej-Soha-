@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>✨ قصر العطور الملكي - سها محمد ✨</title>
+    <style>
+        :root { --gold: #d4af37; --purple: #4b0082; --pink: #ff1493; }
+        body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #fffaff; color: #333; overflow-x: hidden; }
+        
+        /* هيدر ساحر بتأثير متحرك */
+        header { 
+            background: linear-gradient(45deg, var(--purple), var(--pink));
+            height: 450px; display: flex; flex-direction: column; justify-content: center;
+            align-items: center; color: white; text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+            animation: slideIn 2s ease-out;
+        }
+
+        .container { max-width: 1100px; margin: auto; padding: 20px; }
+        
+        /* كروت العطور بتأثيرات بصرية */
+        .perfume-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+        .card { 
+            background: white; padding: 25px; border-radius: 20px; text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1); border: 2px solid #f0f0f0;
+            transition: all 0.5s ease; position: relative; overflow: hidden;
+        }
+        .card:hover { transform: translateY(-20px) scale(1.05); border-color: var(--gold); box-shadow: 0 20px 40px rgba(212,175,55,0.3); }
+        
+        .price { font-size: 1.8em; color: var(--pink); font-weight: bold; display: block; margin: 15px 0; }
+        .emoji-float { font-size: 4em; animation: float 3s infinite ease-in-out; display: block; }
+
+        /* أقسام ملونة مكررة لجعل الموقع طويلاً جداً */
+        .section-long { padding: 100px 20px; text-align: center; margin-bottom: 30px; border-radius: 50px; }
+        .gold-bg { background: linear-gradient(to right, #fff9c4, #fffde7); border-right: 10px solid var(--gold); }
+        .pink-bg { background: #fff0f5; border-left: 10px solid var(--pink); }
+
+        /* أنيميشن */
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(-50px); } to { opacity: 1; transform: translateY(0); } }
+        .pulse { animation: pulse-red 2s infinite; }
+        @keyframes pulse-red { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+
+        footer { background: #222; color: var(--gold); padding: 60px; text-align: center; margin-top: 100px; font-size: 1.5em; }
+        .btn { background: var(--gold); color: white; padding: 15px 40px; border-radius: 30px; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 style="font-size: 4em;">💎 قصر العطور الفاخرة 💎</h1>
+    <p style="font-size: 1.8em;">لمسة سحرية تدوم للأبد مع سها محمد</p>
+</header>
+
+<div class="container">
+    <div class="section-long gold-bg">
+        <h2>✨ اكتشفي سر الجاذبية ✨</h2>
+        <p style="font-size: 1.3em; line-height: 2;">عطورنا ليست مجرد روائح، بل هي ذكريات تُحفر في الذاكرة. نحن في قصر سها محمد نجمع لكِ أندر الزيوت العطرية من الحقول الفرنسية لتصل إليكِ في زجاجة من الأناقة والجمال. كل رشة هي رحلة إلى عالم من الخيال والرفاهية.</p>
+    </div>
+
+    <div class="perfume-grid">
+        <div class="card"><span class="emoji-float">🌸</span><h3>زهور الربيع</h3><p>مزيج من الياسمين والورد الجوري</p><span class="price">850 ج.م</span></div>
+        <div class="card"><span class="emoji-float">🌑</span><h3>سحر الليل</h3><p>عطر غامض من العود والعنبر الأصيل</p><span class="price">1200 ج.م</span></div>
+        <div class="card"><span class="emoji-float">🍓</span><h3>فواكه استوائية</h3><p>انتعاش يدوم طوال اليوم برائحة التوت</p><span class="price">600 ج.م</span></div>
+        <div class="card"><span class="emoji-float">👑</span><h3>الملكي الذهبي</h3><p>عطر المناسبات الفخمة برائحة المسك</p><span class="price">1500 ج.م</span></div>
+    </div>
+
+    <div class="section-long pink-bg">
+        <h2 class="pulse">💖 عرض خاص للعرائس 💖</h2>
+        <p>احصلي على مجموعة سها محمد الكاملة المكونة من 5 عطور فاخرة بخصم مذهل. تألقي في ليلتك الكبيرة برائحة لا تُنسى.</p>
+        <p>عطورنا تتميز بالثبات العالي الذي يصل إلى 48 ساعة، مع فوحان يملأ المكان بمجرد حضورك.</p>
+        <a href="#" class="btn">اطلبي مجموعتك الآن 🛍️</a>
+    </div>
+
+    <div class="perfume-grid">
+        <div class="card"><span class="emoji-float">🌊</span><h3>نسمات البحر</h3><span class="price">550 ج.م</span></div>
+        <div class="card"><span class="emoji-float">🍫</span><h3>شوكولاتة وفانيليا</h3><span class="price">700 ج.م</span></div>
+        <div class="card"><span class="emoji-float">🪵</span><h3>خشب الصندل</h3><span class="price">950 ج.م</span></div>
+        <div class="card"><span class="emoji-float">🍃</span><h3>المسك الأبيض</h3><span class="price">1100 ج.م</span></div>
+    </div>
+
+    <div class="section-long gold-bg" style="margin-top: 50px;">
+        <h2>لماذا عطور سها محمد؟ 👸</h2>
+        <ul style="list-style: none; font-size: 1.4em; line-height: 2.5;">
+            <li>✅ زيوت عطرية فرنسية أصلية 100%.</li>
+            <li>✅ ثبات جبار يدوم لأيام.</li>
+            <li>✅ زجاجات مصممة بلمسة ملكية.</li>
+            <li>✅ توصيل سريع وآمن لباب البيت.</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة © المبرمجة سها محمد ✨</p>
+    <p>تصميم مخصص لعالم الجمال والرفاهية - صيف 2027</p>
+    <div style="font-size: 2.5em; margin-top: 20px;">🧴✨🌹💍💎💄</div>
+</footer>
+
+</body>
+</html>
